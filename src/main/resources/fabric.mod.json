@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "rosaskin",
+  "version": "1.0.0",
+  "name": "RosaSkin",
+  "environment": "client",
+  "entrypoints": { "client": ["rosaskin.RosaSkin"] },
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15", "fabric-api": "*" }
+}
